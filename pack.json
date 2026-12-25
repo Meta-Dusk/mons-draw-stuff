@@ -1,0 +1,13 @@
+{
+    "id": "mons_draw",
+    "name": "MONS LA LA LA",
+    "version": "1.0.0",
+    "author": "Meta-Dusk",
+    "description": "These are from some of the memes as found in Instagram, from @m0ns.draw",
+    "shared_script": "pack.py",
+    "sub_mods": [
+        "entities/miku_lalala",
+        "entities/teto_lalala"
+    ],
+    "app_version": "0.11.0"
+}
