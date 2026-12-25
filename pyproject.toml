@@ -1,0 +1,12 @@
+[project]
+name = "mons_draw"
+version = "1.0.0"
+description = "Contains stuff from m0ns.draw (Instagram)!"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytoningans-api @ https://github.com/Meta-Dusk/pytoningans-api/archive/refs/heads/main.zip",
+]
