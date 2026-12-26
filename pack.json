@@ -1,7 +1,7 @@
 {
   "id": "mons_draw",
   "name": "MONS LA LA LA",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Meta-Dusk",
   "description": "Contains stuff from m0ns.draw (Instagram)!",
   "shared_script": "pack.py",
@@ -9,5 +9,5 @@
     "entities/miku_lalala",
     "entities/teto_lalala"
   ],
-  "app_version": "0.12.1"
+  "app_version": "0.12.2"
 }
