@@ -4,7 +4,7 @@ requires-python = ">=3.14"
 
 [[package]]
 name = "mons-draw"
-version = "1.0.0"
+version = "1.0.1"
 source = { virtual = "." }
 
 [package.dev-dependencies]
@@ -19,6 +19,6 @@ dev = [{ name = "pytoningans-api", url = "https://github.com/Meta-Dusk/pytoninga
 
 [[package]]
 name = "pytoningans-api"
-version = "0.12.1"
+version = "0.12.2"
 source = { url = "https://github.com/Meta-Dusk/pytoningans-api/archive/refs/heads/main.zip" }
-sdist = { hash = "sha256:20875788588c9f4c43df74472cac5c1a5413d1b4f074e00737e03d08c70b14bf" }
+sdist = { hash = "sha256:49a69881ba2f779313ac957c5ce9ae80e73658a589b6f73b63475b7e553c3308" }

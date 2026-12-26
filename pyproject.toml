@@ -1,6 +1,6 @@
 [project]
 name = "mons_draw"
-version = "1.0.0"
+version = "1.0.1"
 description = "Contains stuff from m0ns.draw (Instagram)!"
 readme = "README.md"
 requires-python = ">=3.14"
@@ -10,3 +10,8 @@ dependencies = []
 dev = [
     "pytoningans-api @ https://github.com/Meta-Dusk/pytoningans-api/archive/refs/heads/main.zip",
 ]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+extraPaths = ["."]
